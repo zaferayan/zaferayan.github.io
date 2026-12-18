@@ -4,17 +4,36 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Artify – A masterpiece every day</title>
+    <meta name="description" content="One artwork a day, with the story behind it. Free on iPhone and iPad." />
+    <meta name="apple-itunes-app" content="app-id=6757980727" />
+    <meta property="og:title" content="Artify – A masterpiece every day" />
+    <meta property="og:description" content="One artwork a day, with the story behind it. Free on iPhone and iPad." />
+    <meta property="og:image" content="https://zaferayan.github.io/artify/icon.png" />
+    <link rel="icon" href="icon.png" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main>
+    <main class="landing">
+      <img class="icon" src="icon.png" width="96" height="96" alt="" />
       <h1>Artify</h1>
-      <p>One artwork a day, with the story behind it. Paintings, prints and drawings from museum open-access collections, curated sets, and your own likes, notes and albums.</p>
+      <p class="lead">One artwork a day, with the story behind it.</p>
+      <p>Paintings, prints and drawings from museum open-access collections, curated sets, and your own likes, notes and albums.</p>
+      <a id="get" class="store" href="https://apps.apple.com/app/apple-store/id6757980727?pt=126367167&amp;ct=web&amp;mt=8">Download on the App Store</a>
+      <p class="meta">Free on iPhone and iPad</p>
+      <img class="shot" src="today.jpg" width="300" height="652" alt="Artify's Today screen: Girl with a Pearl Earring by Johannes Vermeer, with its story" />
       <p lang="tr">Her gün bir eser ve ardındaki hikâye. Müzelerin açık koleksiyonlarından tablolar, baskılar ve çizimler; seçkiler, beğenilerin, notların ve albümlerin.</p>
       <div class="links">
         <a href="support/">Support / Destek</a>
         <a href="privacy/">Privacy Policy / Gizlilik Politikası</a>
       </div>
     </main>
+    <script>
+      // Ads link here with ?ct=<campaign>; the App Store link carries it so App Store Connect can count the downloads.
+      var ct = new URLSearchParams(location.search).get('ct');
+      if (ct && /^[a-z0-9-]{1,40}$/.test(ct)) {
+        var link = document.getElementById('get');
+        link.href = link.href.replace('ct=web', 'ct=' + ct);
+      }
+    </script>
   </body>
 </html>

@@ -92,3 +92,40 @@ li {
   text-decoration: none;
   font-weight: 600;
 }
+
+/* Landing page: icon, download button and a screenshot, centred */
+.landing {
+  text-align: center;
+}
+.landing .icon {
+  border-radius: 22px;
+  margin-top: 24px;
+}
+.landing .lead {
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.35;
+  margin: 8px 0 12px;
+}
+.store {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 14px 28px;
+  border-radius: 14px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.landing .shot {
+  display: block;
+  width: min(300px, 80vw);
+  height: auto;
+  margin: 24px auto;
+  border-radius: 28px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.18);
+}
+.landing .links {
+  justify-content: center;
+}
